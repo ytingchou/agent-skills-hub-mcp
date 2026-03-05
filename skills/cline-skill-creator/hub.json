@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "tags": ["skills", "authoring", "cline"],
+  "source": {
+    "type": "external-copy",
+    "repoUrl": "https://github.com/ytingchou/cline-skill-creator",
+    "ref": "8806fb33d29ec46aa1f5e4c06b38d786438b083a",
+    "note": "Copied into internal hub for enterprise lazy fetch"
+  }
+}

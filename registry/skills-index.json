@@ -1,0 +1,24 @@
+{
+  "generatedAt": "2026-03-05T17:39:35.312Z",
+  "skills": [
+    {
+      "name": "cline-skill-creator",
+      "description": "Create and improve Cline skills end to end. Use when the user asks to build a new SKILL.md, refine an existing skill, scaffold skill folders/scripts, validate skill metadata, or improve trigger descriptions so Cline activates the right skill at the right time.",
+      "path": "skills/cline-skill-creator",
+      "version": "1.0.0",
+      "tags": [
+        "skills",
+        "authoring",
+        "cline"
+      ],
+      "source": {
+        "type": "external-copy",
+        "repoUrl": "https://github.com/ytingchou/cline-skill-creator",
+        "ref": "8806fb33d29ec46aa1f5e4c06b38d786438b083a",
+        "note": "Copied into internal hub for enterprise lazy fetch"
+      },
+      "checksum": "fb67e04359cc785814db63478dade5b016bef4ff58b125dbb58c57a432bb7eef",
+      "fileCount": 6
+    }
+  ]
+}
