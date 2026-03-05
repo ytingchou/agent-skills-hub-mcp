@@ -1,0 +1,23 @@
+{
+  "name": "agent-skills-hub-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Cline Skills Hub MCP with lazy skill fetch support for Azure Repos",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx mcp-server/src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/mcp-server/src/index.js",
+    "generate:index": "tsx mcp-server/src/cli/generate-index.ts",
+    "import:external-skill": "node scripts/import-external-skill.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0",
+    "yaml": "^2.8.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.3.0",
+    "tsx": "^4.20.4",
+    "typescript": "^5.9.2"
+  }
+}
